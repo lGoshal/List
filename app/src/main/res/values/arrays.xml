@@ -1,0 +1,10 @@
+<resources>
+    <array name="user_icons">
+        <item>@drawable/supman</item>
+        <item>@drawable/sgirl</item>
+        <item>@drawable/sina</item>
+        <item>@drawable/qq_dizhu</item>
+        <item>@drawable/qq</item>
+        <item>@drawable/uc</item>
+    </array>
+</resources>

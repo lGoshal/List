@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">List</string>
+
+    <string-array name="user_names">
+        <item>Man Superman</item>
+        <item>Sweet Girl</item>
+        <item>Sina Weibo</item>
+        <item>QQ</item>
+        <item>Qween 2</item>
+        <item>UC Browser</item>
+    </string-array>
+</resources>
